@@ -1,34 +1,117 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PaliaTracker - Privacy Policy</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PaliaTracker – Privacy Policy</title>
+<meta name="description" content="Privacy Policy of PaliaTracker, an unofficial fan-made progress tracker for Palia: what data the app processes, why, for how long, and your rights.">
+<style>
+  :root { color-scheme: light dark; }
+  body { font: 1rem/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; max-width: 42rem; margin: 0 auto; padding: 1rem; }
+  h1 { font-size: 1.6rem; line-height: 1.25; }
+  h2 { font-size: 1.25rem; margin-top: 2rem; }
+  h3 { font-size: 1.05rem; margin-top: 1.5rem; }
+  a { color: #0b5cad; }
+  @media (prefers-color-scheme: dark) { a { color: #8ab4f8; } }
+  a:focus-visible { outline: 3px solid currentColor; outline-offset: 2px; }
+  table { border-collapse: collapse; width: 100%; font-size: .95rem; }
+  th, td { border: 1px solid #8886; padding: .4rem .6rem; text-align: left; vertical-align: top; }
+  .note { border-left: 4px solid #8886; padding: .25rem 1rem; }
+  .table-wrap { overflow-x: auto; }
+</style>
 </head>
 <body>
-<h1>Privacy Policy</h1>
-<p><strong>Last updated:</strong> March 2026</p>
+<main>
+<h1>Privacy Policy – PaliaTracker</h1>
+<p><strong>Last updated:</strong> December 2, 2026</p>
 
-<h2>What data we collect</h2>
-<p>PaliaTracker collects your email address and display name when you sign in with Google or email/password. We also store your fish tracking progress (which fish you have caught).</p>
+<p>PaliaTracker is an <strong>unofficial fan-made app</strong>. It is not affiliated with, sponsored by or endorsed by Singularity 6 or Palia. “Palia” and related names are trademarks of their owners.</p>
 
-<h2>How we use your data</h2>
-<p>Your data is used solely to provide the fish tracking functionality and sync your progress across devices. We also collect anonymous usage analytics (e.g., features used, fish caught events) to improve the app.</p>
-
-<h2>Data storage</h2>
-<p>Your data is stored securely in Google Firebase (Authentication and Firestore). Analytics data is collected via Firebase Analytics.</p>
-
-<h2>Third-party services</h2>
+<h2>1. Who is responsible for your data</h2>
 <ul>
-    <li>Firebase Authentication</li>
-    <li>Firebase Firestore</li>
-    <li>Firebase Analytics</li>
+  <li><strong>Controller:</strong> dpucciariello, de Daniel Gomes Pucciariello</li>
+  <li><strong>Privacy contact:</strong> <a href="mailto:contact@dpucciariello.com">contact@dpucciariello.com</a></li>
+</ul>
+<p>If you email us, we use your address and your message only to reply, and we keep them for up to 12 months after our last reply.</p>
+
+<h2>2. The app works without an account</h2>
+<p>You can use PaliaTracker as a guest. In guest mode your progress is stored only on your device and is not sent to our servers. If you sign in after using the app as a guest, the progress saved on your device moves to your account. Ads, usage statistics and crash reports (sections 3.3 to 3.5) apply in guest mode as well, with the same choices.</p>
+
+<h2>3. What data we process</h2>
+
+<h3>3.1 On your device only</h3>
+<p>Your progress in the trackers (fish, bugs, foraging, cooking, gifts, bundles, accomplishments, weekly challenges, artifacts, plushies, furniture, Maji Market and mini-trackers) and the dates of daily and weekly resets. It is stored in the app’s private storage. If Android’s backup is enabled on your phone, this data may be included in your Google backup.</p>
+<p>To decide when to ask you to rate the app on Google Play, PaliaTracker also keeps, <strong>only on your device</strong>, which items you have marked, how many times the app has been opened and the app version in which it last asked. We do not collect this information or send it to anyone, and it is not included in Android backups. The list of marked items is erased when you delete your account and choose to erase the progress on this device, and everything is erased when you uninstall. The rating dialog itself is shown by Google Play, which decides whether to display it.</p>
+
+<h3>3.2 If you create an account</h3>
+<ul>
+  <li><strong>Firebase Authentication (Google):</strong> your email address, display name (if your Google account has one), a unique user ID, and your password if you sign up with email (stored by Google as a hash; we never see it). Google also processes your IP address and device information to secure the service.</li>
+  <li><strong>Cloud Firestore (Google):</strong> your progress in each tracker (item identifiers and their state), stored under your user ID, so that it syncs between your devices. We do not store your email or name in Firestore.</li>
 </ul>
 
-<h2>Data deletion</h2>
-<p>You can request deletion of your data at any time by contacting us at <strong>daniel.pucciariello@gmail.com</strong>.</p>
+<h3>3.3 Usage statistics (Firebase / Google Analytics)</h3>
+<p>The app asks you once, in its own question, whether it may send usage statistics and crash reports. <strong>Nothing is collected until you accept, wherever you are</strong>; if you do not answer or you decline, nothing is sent. If you accept, the app sends events such as which tracker you open, which item you mark as caught or obtained, which filter you apply, and when you log in or out. Events carry item identifiers and names from the game, never free text you type. Google Analytics for Firebase also receives, automatically, an app-instance identifier, device model, operating system version, app version, country/region and approximate location derived from your IP address. We do not set a user ID, so events are not linked to your account by us. You can change your answer at any time on the <strong>About</strong> screen; when you turn it off, the app stops collecting, deletes the analytics data still on your device and resets the app-instance identifier. Google Analytics keeps the user-level and event-level data for <strong>2 months</strong> (section 7).</p>
 
-<h2>Contact</h2>
-<p>If you have questions about this policy, contact us at <strong>daniel.pucciariello@gmail.com</strong>.</p>
+<h3>3.4 Advertising (Google AdMob)</h3>
+<p>The app shows banner ads served by Google AdMob: on the tracker screens, and on the home screen in guest mode. To serve and measure ads, and to prevent fraud, Google processes your IP address, interactions with the ads, diagnostic data, and device and app identifiers (for example an app-set ID). This app is configured <strong>not to request</strong> your Android advertising ID.</p>
+<p>In the European Economic Area and the United Kingdom, <strong>ads are only requested after you answer the consent message</strong> (Google User Messaging Platform). You can review or change your choice at any time under <strong>About → Ad privacy options</strong>. Outside these regions Google may serve ads without showing the message; the option to revisit it is offered only where it applies.</p>
+
+<h3>3.5 Crash reports (Firebase Crashlytics)</h3>
+<p>To keep the app stable, the app can send a report when it crashes or stops responding. A report contains the technical trace of the error (including the error message), the state of the app at that moment, device model, operating system version, app version, random installation identifiers (Crashlytics installation UUID and Firebase installation ID) and, before the crash, recent usage events like those in section 3.3. We do not add your email, name or account ID to these reports. Crash reporting is <strong>off until you accept</strong> the same question as for usage statistics. While it is off, a report of a crash may be written on your device; it is not sent, and the app deletes it the next time it opens, so it is not sent later even if you accept afterwards. When you turn it off on the <strong>About</strong> screen, the app stops sending and deletes reports not yet sent. Google keeps crash reports and the related identifiers for 90 days before starting to remove them (<a href="https://firebase.google.com/support/privacy">Firebase privacy</a>).</p>
+
+<h2>4. Why we process it, and the legal basis</h2>
+<div class="table-wrap">
+<table>
+  <thead><tr><th>Purpose</th><th>Data</th><th>Legal basis</th></tr></thead>
+  <tbody>
+    <tr><td>Account and sign-in</td><td>email, name, user ID</td><td>Contract (Art. 6(1)(b) GDPR)</td></tr>
+    <tr><td>Sync of your progress</td><td>tracker states in Firestore</td><td>Contract (Art. 6(1)(b))</td></tr>
+    <tr><td>Ads</td><td>device and ad identifiers, IP</td><td>Consent (Art. 6(1)(a)); outside the EEA/UK, the applicable local rules</td></tr>
+    <tr><td>Usage statistics</td><td>app-instance ID, events</td><td>Consent (Art. 6(1)(a)), given in the app’s own question; nothing is collected before</td></tr>
+    <tr><td>App stability (crash reports)</td><td>crash traces, device and app data, installation IDs</td><td>Consent (Art. 6(1)(a)), same question as usage statistics</td></tr>
+    <tr><td>Security and abuse prevention</td><td>IP, logs held by Google</td><td>Legitimate interests (Art. 6(1)(f))</td></tr>
+    <tr><td>Replying to your emails</td><td>your email address and message</td><td>Legitimate interests (Art. 6(1)(f))</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h2>5. Who receives your data</h2>
+<p>Google LLC and Google Ireland Limited, for Firebase Authentication, Cloud Firestore, Google Analytics for Firebase, Firebase Crashlytics and AdMob. For Firebase, Google generally acts as our processor; Google Analytics is a separate service subject to separate terms (<a href="https://firebase.google.com/support/privacy">Firebase privacy</a>). For AdMob, Google lists the service among those covered by its <a href="https://business.safety.google/adscontrollerterms/">Google Ads Controller-Controller Data Protection Terms</a> (<a href="https://business.safety.google/adsservices/">list of services</a>), under which each party, Google and the app developer, is an independent controller of the personal data it processes. We do not sell your data. Ad partners who take part in the ad auction may receive ad-related data, as described in Google’s own notices (<a href="https://policies.google.com/privacy">Google Privacy Policy</a>).</p>
+
+<h2>6. International transfers</h2>
+<p>Your account data is stored on Google’s servers (Firebase), which may be outside the European Economic Area. According to Google, Firebase Authentication runs only from data centers in the United States, and other Firebase services may process and store data wherever Google maintains facilities. Google states that it complies with the EU–U.S. Data Privacy Framework and has certified that it adheres to its principles (<a href="https://firebase.google.com/support/privacy">Firebase privacy</a>, section “International Data Transfers”). For advertising, Google also states that it relies on the EU–U.S. Data Privacy Framework to transfer EEA personal data to the United States and that it may rely on the European Commission’s Standard Contractual Clauses for certain transfers where it does not rely on such a framework (<a href="https://business.safety.google/adsdatatransfers/">Google Ads data transfers</a>).</p>
+
+<h2>7. How long we keep it</h2>
+<div class="table-wrap">
+<table>
+  <thead><tr><th>Data</th><th>Retention</th></tr></thead>
+  <tbody>
+    <tr><td>On-device progress</td><td>Until you delete the app data or uninstall</td></tr>
+    <tr><td>Account and Firestore progress</td><td>Until you delete your account. You can delete it <strong>inside the app</strong> (Profile → “Excluir conta”, immediate) or, without the app, through the <a href="https://danielpucci.github.io/paliatracker-privacy/delete-account.html">account deletion page</a> or by email to the privacy contact; email requests are completed within <strong>30 days</strong>. Usage statistics and ad data are not linked to the account and are not deleted by this action</td></tr>
+    <tr><td>Analytics data (user-level and event-level)</td><td><strong>2 months</strong>; Google deletes expired data in a monthly process. Aggregated standard reports are not affected by this period (<a href="https://support.google.com/analytics/answer/7667196">Google Analytics data retention</a>)</td></tr>
+    <tr><td>Ad data</td><td>Held by Google under its own policies</td></tr>
+    <tr><td>Crash reports</td><td>90 days, then Google starts removing them. Not linked to your account, so deleting the account does not delete them</td></tr>
+    <tr><td>Emails you send us</td><td>Up to 12 months after our last reply</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h2>8. Your rights</h2>
+<p>If the GDPR or the UK GDPR applies to you: access, rectification, erasure, restriction, portability, objection, and withdrawal of consent at any time (withdrawal does not affect earlier processing). To delete your account and the data linked to it, use <strong>Profile → “Excluir conta”</strong> in the app or the <a href="https://danielpucci.github.io/paliatracker-privacy/delete-account.html">web page</a>. To exercise the other rights, write to <a href="mailto:contact@dpucciariello.com">contact@dpucciariello.com</a>. For usage statistics and crash reports, use the switch on the <strong>About</strong> screen; for ads, use <strong>About → Ad privacy options</strong>. You may complain to your supervisory authority; in Portugal, the Comissão Nacional de Proteção de Dados (CNPD), <a href="https://www.cnpd.pt">https://www.cnpd.pt</a>.</p>
+
+<h2>9. Children</h2>
+<p>PaliaTracker is <strong>not intended for children under 13</strong>, and we do not knowingly collect their data. If you believe a child under 13 has given us data, contact us and we will delete it. In some countries the age of digital consent is higher than 13; if you are below that age where you live, please do not create an account or accept the app’s questions without a parent or guardian.</p>
+
+<h2>10. Security</h2>
+<p>Data travels over HTTPS/TLS to Google services.</p>
+
+<h2>11. Fan content and credits</h2>
+<p>Some game information shown in the app comes from the community wiki <a href="https://palia.wiki.gg">palia.wiki.gg</a>, whose text is available under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Game names and artwork belong to their owners.</p>
+
+<h2>12. Changes</h2>
+<p>We will announce material changes in the app and update the date at the top.</p>
+
+<p class="note">See also: <a href="https://danielpucci.github.io/paliatracker-privacy/delete-account.html">how to delete your account and data</a>.</p>
+</main>
 </body>
 </html>
